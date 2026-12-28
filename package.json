@@ -1,0 +1,16 @@
+{
+  "name": "situ-app",
+  "private": true,
+  "version": "1.0.0",
+  "type": "module",
+  "description": "思途 · 习思想刷题：可安装、可离线的手机刷题 PWA",
+  "scripts": {
+    "start": "node tools/serve.mjs",
+    "build:bank": "node tools/build-bank.mjs",
+    "check:bank": "node tools/check-bank.mjs",
+    "test": "node tools/test-logic.mjs",
+    "check:layout": "node tools/layout-check.mjs",
+    "smoke": "node tools/smoke-ui.mjs",
+    "deploy": "powershell -NoProfile -ExecutionPolicy Bypass -File tools/deploy.ps1"
+  }
+}

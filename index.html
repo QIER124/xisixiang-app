@@ -1,0 +1,63 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>思途 · 习思想刷题</title>
+<meta name="description" content="习近平新时代中国特色社会主义思想概论刷题：488 道题、错题本、统计与必背清单，可离线使用。">
+<meta name="theme-color" content="#1e3a5f" media="(prefers-color-scheme: light)">
+<meta name="theme-color" content="#10151d" media="(prefers-color-scheme: dark)">
+<link rel="manifest" href="./manifest.webmanifest">
+<link rel="icon" href="./icons/favicon.png" sizes="32x32" type="image/png">
+<link rel="apple-touch-icon" href="./icons/apple-touch-icon.png">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-status-bar-style" content="default">
+<meta name="apple-mobile-web-app-title" content="思途">
+<link rel="stylesheet" href="./assets/app.css">
+</head>
+<body>
+<div id="boot" class="boot">
+  <div class="boot-logo">思</div>
+  <div class="boot-text">正在打开题库…</div>
+</div>
+
+<main id="main" hidden></main>
+
+<nav id="tabbar" class="tabbar" aria-label="主导航" hidden>
+  <button type="button" class="tab" data-view="home" aria-label="首页">
+    <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3 10.8 12 3l9 7.8"></path><path d="M5.2 9.8V21h13.6V9.8"></path><path d="M9.5 21v-6.2h5V21"></path></svg>
+    <span>首页</span>
+  </button>
+  <button type="button" class="tab" data-view="bank" aria-label="题库">
+    <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 4.5A2.5 2.5 0 0 1 7.5 2H19v18H7.5A2.5 2.5 0 0 1 5 17.5z"></path><path d="M5 17.5A2.5 2.5 0 0 1 7.5 15H19"></path></svg>
+    <span>题库</span>
+  </button>
+  <button type="button" class="tab" data-view="wrong" aria-label="错题与收藏">
+    <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6 3.5h12a1 1 0 0 1 1 1V21l-7-4.2L5 21V4.5a1 1 0 0 1 1-1z"></path><path d="m9.2 9.2 5.6 4.6"></path><path d="m14.8 9.2-5.6 4.6"></path></svg>
+    <span>错题</span>
+  </button>
+  <button type="button" class="tab" data-view="stats" aria-label="统计">
+    <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 20V10"></path><path d="M10 20V4"></path><path d="M16 20v-7"></path><path d="M3 20h18"></path></svg>
+    <span>统计</span>
+  </button>
+  <button type="button" class="tab" data-view="me" aria-label="我的">
+    <svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="8" r="4"></circle><path d="M4.5 21a7.5 7.5 0 0 1 15 0"></path></svg>
+    <span>我的</span>
+  </button>
+</nav>
+
+<div id="study-root"></div>
+<div id="modal-root"></div>
+<div id="toast" class="toast" role="status" aria-live="polite" hidden></div>
+
+<noscript>
+  <div class="boot">
+    <div class="boot-logo">思</div>
+    <div class="boot-text">请开启 JavaScript 后再打开思途。</div>
+  </div>
+</noscript>
+
+<script type="module" src="./assets/app.js"></script>
+</body>
+</html>

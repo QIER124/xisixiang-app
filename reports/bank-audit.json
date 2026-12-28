@@ -1,0 +1,158 @@
+{
+  "builtAt": "2026-12-28T15:49:42.738Z",
+  "base": {
+    "total": 425,
+    "byType": {
+      "single": 212,
+      "multi": 128,
+      "short": 34,
+      "judge": 51
+    }
+  },
+  "source": {
+    "total": 488,
+    "byType": {
+      "single": 240,
+      "multi": 147,
+      "short": 35,
+      "judge": 66
+    }
+  },
+  "multiSpecial": {
+    "total": 137,
+    "chapters": [
+      "导论",
+      "第一章",
+      "第二章",
+      "第三章 + 第十七章",
+      "第四章",
+      "第五章",
+      "第六章",
+      "第七章",
+      "第八章",
+      "第九章",
+      "第十章",
+      "第十一章",
+      "第十二章",
+      "第十三章",
+      "第十六章",
+      "第十四章"
+    ]
+  },
+  "final": {
+    "total": 488,
+    "byType": {
+      "single": 240,
+      "multi": 147,
+      "judge": 66,
+      "short": 35
+    },
+    "byChapter": {
+      "导论": {
+        "single": 20,
+        "multi": 5,
+        "judge": 0,
+        "short": 3
+      },
+      "第一章": {
+        "single": 15,
+        "multi": 5,
+        "judge": 5,
+        "short": 2
+      },
+      "第二章": {
+        "single": 15,
+        "multi": 5,
+        "judge": 0,
+        "short": 4
+      },
+      "第三章 + 第十七章": {
+        "single": 15,
+        "multi": 5,
+        "judge": 5,
+        "short": 2
+      },
+      "第四章": {
+        "single": 14,
+        "multi": 15,
+        "judge": 6,
+        "short": 3
+      },
+      "第五章": {
+        "single": 10,
+        "multi": 5,
+        "judge": 0,
+        "short": 2
+      },
+      "第六章": {
+        "single": 10,
+        "multi": 5,
+        "judge": 0,
+        "short": 3
+      },
+      "第七章": {
+        "single": 15,
+        "multi": 10,
+        "judge": 5,
+        "short": 2
+      },
+      "第八章": {
+        "single": 15,
+        "multi": 10,
+        "judge": 5,
+        "short": 2
+      },
+      "第九章": {
+        "single": 13,
+        "multi": 8,
+        "judge": 5,
+        "short": 2
+      },
+      "第十章": {
+        "single": 15,
+        "multi": 10,
+        "judge": 7,
+        "short": 2
+      },
+      "第十一章": {
+        "single": 15,
+        "multi": 10,
+        "judge": 5,
+        "short": 3
+      },
+      "第十二章": {
+        "single": 15,
+        "multi": 10,
+        "judge": 0,
+        "short": 1
+      },
+      "第十三章": {
+        "single": 10,
+        "multi": 7,
+        "judge": 6,
+        "short": 0
+      },
+      "第十五章": {
+        "single": 15,
+        "multi": 10,
+        "judge": 5,
+        "short": 2
+      },
+      "第十六章": {
+        "single": 15,
+        "multi": 10,
+        "judge": 5,
+        "short": 2
+      },
+      "第十四章": {
+        "single": 13,
+        "multi": 17,
+        "judge": 7,
+        "short": 0
+      }
+    }
+  },
+  "added": 63,
+  "warnings": [],
+  "skipped": []
+}
